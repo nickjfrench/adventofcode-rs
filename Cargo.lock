@@ -76,11 +76,14 @@ dependencies = [
 ]
 
 [[package]]
-name = "aoc_2025"
+name = "aoc_2026"
 version = "0.1.0"
+dependencies = [
+ "aoc_shared",
+]
 
 [[package]]
-name = "aoc_2026"
+name = "aoc_shared"
 version = "0.1.0"
 
 [[package]]
@@ -2359,6 +2362,8 @@ dependencies = [
 name = "runner"
 version = "0.1.0"
 dependencies = [
+ "aoc_2026",
+ "aoc_shared",
  "iced",
 ]
 

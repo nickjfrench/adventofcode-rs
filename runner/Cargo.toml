@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 iced = "0.14.0"
+aoc_2026 = { path = "../aoc_2026"}
+aoc_shared = { path = "../aoc_shared"}

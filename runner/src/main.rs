@@ -1,3 +1,5 @@
+use aoc_2026::solve;
+use aoc_shared::{DayNum, YearNum};
 use iced::{
     widget::{button, column, row, text},
     Element,
@@ -12,9 +14,6 @@ enum ErrorMessage {
     NoYearSelected,
     NoDaySelected,
 }
-
-type YearNum = u16;
-type DayNum = u8;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 struct Year {
@@ -121,6 +120,8 @@ impl App {
                 // Check day exists in year
                 if found_year.days.contains(&day_num) {
                     println!("Solve pressed on year {year_num}, day {day_num}");
+                    let answer = solve(day_num);
+                    println!("Answer: {answer:?}")
                 } else {
                     self.error = ErrorMessage::InvalidDay;
                 }
